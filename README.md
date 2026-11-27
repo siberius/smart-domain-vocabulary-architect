@@ -1,5 +1,9 @@
 # Smart Prompt: Domain Vocabulary and Terminology Architect
 
+> Article and context on Vibemaker: [Domain Vocabulary Architect](https://vibemaker.cz/clanek/architekt-oboroveho-slovniku/)
+
+[![Domain Vocabulary Architect](docs/nahled.gif)](https://vibemaker.cz/clanek/architekt-oboroveho-slovniku/)
+
 [Česky](README.cs.md)
 
 A prompt for builders, educators and non-specialists that translates everyday lay descriptions into exact industry terminology, an anti-glossary and a reusable calibration prompt tailored to a specific AI tool.

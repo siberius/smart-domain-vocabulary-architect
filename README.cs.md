@@ -1,5 +1,9 @@
 # Smart Prompt: Architekt oborového slovníku a pojmů
 
+> Online článek a kontext na Vibemaker: [Architekt oborového slovníku](https://vibemaker.cz/clanek/architekt-oboroveho-slovniku/)
+
+[![Architekt oborového slovníku](docs/nahled.gif)](https://vibemaker.cz/clanek/architekt-oboroveho-slovniku/)
+
 [English](README.md)
 
 Prompt pro tvůrce, učitele i laiky, který převádí nejasné laické popisy do přesné oborové terminologie, vytváří anti-slovník častých chyb a generuje osobní kalibrační prompt pro konkrétní AI nástroj.
