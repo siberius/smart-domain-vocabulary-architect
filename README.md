@@ -2,7 +2,11 @@
 
 > Article and context on Vibemaker: [Domain Vocabulary Architect](https://vibemaker.cz/clanek/architekt-oboroveho-slovniku/)
 
-[![Domain Vocabulary Architect](docs/nahled.gif)](https://vibemaker.cz/clanek/architekt-oboroveho-slovniku/)
+<p align="center">
+  <a href="https://vibemaker.cz/clanek/architekt-oboroveho-slovniku/">
+    <img src="docs/nahled.gif" alt="Domain Vocabulary Architect">
+  </a>
+</p>
 
 [Česky](README.cs.md)
 

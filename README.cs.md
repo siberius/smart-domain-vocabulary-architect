@@ -2,7 +2,11 @@
 
 > Online článek a kontext na Vibemaker: [Architekt oborového slovníku](https://vibemaker.cz/clanek/architekt-oboroveho-slovniku/)
 
-[![Architekt oborového slovníku](docs/nahled.gif)](https://vibemaker.cz/clanek/architekt-oboroveho-slovniku/)
+<p align="center">
+  <a href="https://vibemaker.cz/clanek/architekt-oboroveho-slovniku/">
+    <img src="docs/nahled.gif" alt="Architekt oborového slovníku">
+  </a>
+</p>
 
 [English](README.md)
 
